@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const benefits = [
   {
     title: "Находит связи партнёрств",
@@ -66,7 +68,7 @@ export default function Home() {
     <div className="min-h-screen">
       {/* Шапка */}
       <header className="mx-auto flex max-w-5xl items-center justify-between px-6 py-6">
-        <span className="text-lg font-semibold tracking-tight">11111</span>
+        <span className="text-lg font-semibold tracking-tight">CollabFound</span>
         <a
           href="#contact"
           className="text-sm text-muted transition-colors hover:text-foreground"
@@ -77,23 +79,35 @@ export default function Home() {
 
       {/* Герой — главный экран */}
       <section className="mx-auto max-w-5xl px-6 pb-24 pt-16 md:pt-24">
-        <div className="max-w-2xl">
-          <p className="mb-4 text-sm font-medium uppercase tracking-widest text-accent">
-            Аналитическая платформа
-          </p>
-          <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-5xl md:leading-tight">
-            Партнёрства между креаторами и&nbsp;вашим бизнесом — на&nbsp;основе данных
-          </h1>
-          <p className="mt-6 text-lg leading-relaxed text-muted md:text-xl">
-            Мы находим связи, упаковываем идеи коллабораций и даём доказательную базу —
-            чтобы вы приходили к партнёру с готовым предложением, а не с догадками.
-          </p>
-          <a
-            href="#contact"
-            className="mt-10 inline-flex items-center rounded-full bg-accent px-8 py-3.5 text-sm font-medium text-white transition-colors hover:bg-accent-hover"
-          >
-            Получить демо
-          </a>
+        <div className="grid items-center gap-12 md:grid-cols-2 md:gap-16">
+          <div>
+            <p className="mb-4 text-sm font-medium uppercase tracking-widest text-accent">
+              Аналитическая платформа
+            </p>
+            <h1 className="text-4xl font-semibold leading-tight tracking-tight md:text-5xl md:leading-tight">
+              Партнёрства между креаторами и&nbsp;вашим бизнесом — на&nbsp;основе данных
+            </h1>
+            <p className="mt-6 text-lg leading-relaxed text-muted md:text-xl">
+              Мы находим связи, упаковываем идеи коллабораций и даём доказательную базу —
+              чтобы вы приходили к партнёру с готовым предложением, а не с догадками.
+            </p>
+            <a
+              href="#contact"
+              className="mt-10 inline-flex items-center rounded-full bg-accent px-8 py-3.5 text-sm font-medium text-white transition-colors hover:bg-accent-hover"
+            >
+              Получить демо
+            </a>
+          </div>
+          <div className="flex justify-center md:justify-end">
+            <Image
+              src="/hero-image.png"
+              alt="CollabFound — партнёрства на основе данных"
+              width={663}
+              height={1024}
+              className="w-full max-w-xs object-contain md:max-w-sm"
+              priority
+            />
+          </div>
         </div>
       </section>
 
